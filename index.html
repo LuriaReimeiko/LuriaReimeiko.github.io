@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>~/home</title>
+  <meta name="theme-color" content="#11111b">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="term">
+  <div class="titlebar" aria-hidden="true"><span>usr@luria: ~</span></div>
+
+  <main class="screen">
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">home</a></li>
+        <li><a href="#components">components</a></li>
+        <li><a href="#forms">forms</a></li>
+        <li><a href="recommended.html">~/recommended.html</a></li>
+      </ul>
+    </nav>
+
+    <p class="prompt"><span class="user">usr</span>@<span class="host">luria</span>:<span class="path">~</span><span class="sym">$</span> cat README.md</p>
+    <h1>Terminal base</h1>
+    <p>A small HTML and CSS starting point. No JavaScript, no build step, one stylesheet. Copy <code>style.css</code>, keep the <code>.term</code> wrapper, and write content.</p>
+    <div class="row">
+      <a class="btn" href="#components">Browse components</a>
+      <a class="btn ghost" href="#about">Read more</a>
+    </div>
+    <p class="dashafter dashbefore">Test</p>
+
+    <p class="prompt"><span class="user">usr</span>@<span class="host">luria</span>:<span class="path">~/components</span><span class="sym">$</span> ls -l</p>
+    <h2 id="components">Components</h2>
+
+    <h3>Text and lists</h3>
+    <p>Body text uses <strong>strong</strong>, <em>emphasis</em>, <a href="#">links</a>, <code>inline code</code> and <kbd>Ctrl</kbd> + <kbd>C</kbd>.</p>
+    <ul>
+      <li>Unordered items get a dash marker</li>
+      <li>Headings get a markdown-style prefix</li>
+    </ul>
+    <ol>
+      <li>Ordered lists keep native numbers</li>
+      <li>Markers use the muted overlay color</li>
+    </ol>
+    <dl>
+      <dt>font</dt><dd>Fira Code, 400 and 700</dd>
+      <dt>theme</dt><dd>Catppuccin Mocha</dd>
+      <dt>accent</dt><dd>Mauve, set via <code>--accent</code></dd>
+    </dl>
+    <blockquote><p>Quotes use a left rule and muted text.</p></blockquote>
+
+    <h3>Code</h3>
+<pre><code><span class="c-com">// C++26</span>
+<span class="c-key">auto</span> <span class="c-fn">main</span>() <span class="c-key">-&gt;</span> <span class="c-typ">int</span> {
+    std::<span class="c-fn">println</span>(<span class="c-str">"hello, {}"</span>, <span class="c-str">"world"</span>);
+    <span class="c-key">return</span> <span class="c-num">0</span>;
+}</code></pre>
+
+    <h3>Alerts and tags</h3>
+    <div class="note">Info note. Default border is blue.</div>
+    <div class="note ok">Success note.</div>
+    <div class="note warn">Warning note.</div>
+    <div class="note err">Error note.</div>
+    <p><span class="tag accent">mauve</span> <span class="tag">html</span> <span class="tag">css</span> <span class="tag">static</span></p>
+
+    <h3>Table</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>name</th><th>size</th><th>status</th></tr></thead>
+        <tbody>
+          <tr><td>index.html</td><td>4.1K</td><td class="ok">ok</td></tr>
+          <tr><td>style.css</td><td>8.7K</td><td class="ok">ok</td></tr>
+          <tr><td>legacy.css</td><td>0.2K</td><td class="warn">deprecated</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Boxes and collapsibles</h3>
+    <div class="grid">
+      <fieldset><legend>box one</legend>Fieldset with a legend as the title.</fieldset>
+      <div class="box">Plain box. Use inside <code>.grid</code> for columns.</div>
+    </div>
+    <details>
+      <summary>Expandable section</summary>
+      <p>Native <code>details</code> element. Works without JavaScript.</p>
+    </details>
+
+    <p class="prompt"><span class="user">usr</span>@<span class="host">luria</span>:<span class="path">~/forms</span><span class="sym">$</span> ./contact</p>
+    <h2 id="forms">Forms</h2>
+    <form action="#" method="post">
+      <label for="name">name</label>
+      <input id="name" name="name" type="text" placeholder="ada">
+      <label for="msg">message</label>
+      <textarea id="msg" name="msg" rows="4" placeholder="say something"></textarea>
+      <label><input type="checkbox" name="copy"> send me a copy</label>
+      <button class="btn" type="submit">Send message</button>
+    </form>
+
+    <p class="prompt"><span class="user">usr</span>@<span class="host">luria</span>:<span class="path">~/about</span><span class="sym">$</span> whoami</p>
+    <h2 id="about">About</h2>
+    <p>Override tokens in <code>:root</code> to retheme. Swap <code>--accent</code> for any Mocha color, for example <code>var(--blue)</code>.</p>
+    <p class="prompt"><span class="user">usr</span>@<span class="host">luria</span>:<span class="path">~</span><span class="sym">$</span> <span class="cursor" aria-hidden="true"></span></p>
+  </main>
+</div>
+
+<footer class="statusline">
+  <span class="mode">1</span>
+  <span class="fill">~/index.html</span>
+  <span class="pos">utf-8</span>
+</footer>
+
+</body>
+</html>
